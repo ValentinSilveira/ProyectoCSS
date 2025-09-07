@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/miEstilo.css">
+    <link rel="icon" type="image/x-icon" href="./img/favicon.ico">
+    <title>Mi clase</title>
+</head>
+
+<body>
+    <header>
+        <figure>
+            <img src="./img/354-3545299_travels-with-dan-agencias-de-viajes-colombia-removebg-preview.png"
+                alt="Logo de la agencia de viaje" title="logo">
+        </figure>
+        <nav>
+            <ul>
+                <li>
+                    <a href="#Portada">Portad<span class="no-spacing">a</span></a>
+                </li>
+                <li>
+                    <a href="#Nuevos">Nuevo<span class="no-spacing">s</span></a>
+                </li>
+                <li>
+                    <a href="#Destacados">Destacado<span class="no-spacing">s</span></a>
+                </li>
+                <li>
+                    <a href="#Reservas">Reserva<span class="no-spacing">s</span></a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="Portada">
+            <h1>VIAJESYA</h1>
+            <p>¿Queres mas opciones?
+                <a href="#">Ver mas</a>
+            </p>
+        </section>
+        <section id="Nuevos">
+            <h2>NUEVOS DESTINOS</h2>
+            <article>
+                <figure>
+                    <img src="./img/que-visitar-en-barcelona-1.jpg" alt="Sagrada Familia" title="Foto de la ciudad">
+                </figure>
+                <h3>Barcelona</h3>
+                <p> Barcelona es la capital cosmopolita de la región de Cataluña en España, es conocida por su arte y
+                    arquitectura. La fantástica iglesia de la Sagrada Familia y otros hitos modernistas diseñados por
+                    Antoni Gaudí adornan la ciudad.</p>
+                <div>
+                    <p>
+                        <a href="#">Ver más</a>
+                    </p>
+                </div>
+            </article>
+            <article>
+                <figure>
+                    <img src="./img/65cbc337df3bd9937f0f9055_Hero-Wide-CUN-Silver-Krystal-Cancun.jpg" alt="Playa cancun"
+                        title="foto de la playa">
+                </figure>
+                <h3>Cancún</h3>
+                <p>Cancún una ciudad de México ubicada en la península de Yucatán y que es conocida por sus playas, los
+                    numerosos centros turísticos y la vida nocturna. Se compone de 2 áreas distintas: la franja costera
+                    con hoteles altos, clubes nocturnos, tiendas y restaurantes.</p>
+                <div>
+                    <p>
+                        <a href="#">Ver más</a>
+                    </p>
+                </div>
+            </article>
+            <article>
+                <figure>
+                    <img src="./img/Rio_de_Janeiro.jpg" alt="Ciudad Rio de Janeiro" title="Foto de la ciudad">
+                </figure>
+                <h3>Rio de Janeiro</h3>
+                <p>Río de Janeiro una enorme ciudad costera de Brasil, famosa por sus playas, la estatua del Cristo
+                    Redentor y el morro Pan de Azúcar, una cima de granito con teleféricos que ascienden a su cima.
+                    Conocida también por sus favelas.</p>
+                <div>
+                    <p>
+                        <a href="#">Ver más</a>
+                    </p>
+                </div>
+            </article>
+        </section>
+        <section id="Destacados">
+            <h2>DESTINOS DESTACADOS</h2>
+            <article>
+                <h3>BARCELONA</h3>
+                <P>Montjuich​​ o Montjuic es una montaña en Barcelona, con una altura de 177 metros sobre el nivel del
+                    mar, que alberga un barrio homónimo, en el distrito de Sans-Montjuich.</P>
+            </article>
+            <article>
+                <figure>
+                    <img src="./img/AAA-montjuic-barcelona.jpg" alt="Montjuic" title="Montaña Montjuic"></img>
+                </figure>
+            </article>
+            <article>
+                <figure>
+                    <img src="./img/chichen-itza-tour.jpg_1381375329.jpg" alt="Templo de Kukulcán"
+                        title="Templo de Kukulcán"></img>
+                </figure>
+            </article>
+            <article>
+                <h3>CANCUN</h3>
+                <P>En Cancún podes aprovechar y disfrutar el Templo de
+                    Kukulcán o El Castillo, famoso por ser una de las 7 maravillas del mundo moderno. O Vistar la famosa
+                    Isla Mujeres y podrás
+                    relajarte, o disfrutar de actividades más agitadas, como buceo, fiestas, parques y el museo
+                    subacuático.</P>
+            </article>
+            <article>
+                <figure>
+                    <img src="./img/xcaret6.jpg" alt="Isla Mujeres" title="Isla Mujeres"></img>
+                </figure>
+            </article>
+            <article>
+                <h3>RIO DE JANEIRO</h3>
+                <P>El Pan de Azúcar es un peñasco situado en Río de Janeiro, Brasil, en la boca de la bahía de Guanabara
+                    sobre una península que sobresale en el océano Atlántico.</P>
+            </article>
+            <article>
+                <figure>
+                    <img src="./img/146.jpg" alt="Pan de azucar" title="Pan de azucar"></img>
+                </figure>
+            </article>
+        </section>
+        <section id="Reservas">
+            <h2>Reservas y horarios</h2>
+            <div class="container">
+                <article>
+                    <figure>
+                        <img src="./img/c90af173a77afb05e1a38fd2b899ffd8.jpg" alt="Imagen para reserva" title="Reserva">
+                    </figure>
+                </article>
+                <article>
+                    <h3>RESERVAR</h3>
+                    <form>
+                        <fieldset>
+                            <label for="nombre">Nombre completo</label>
+                            <input type="text" name="nombre" id="nombre" placeholder="Ingrese su nombre" required>
+                            <select name="destino" id="destino" required>
+                                <option value="" disabled selected>Destino</option>
+                                <option value="Barcelona">Barcelona</option>
+                                <option value="Cancún">Cancún</option>
+                                <option value="RioDeJaneiro">Rio de Janeiro</option>
+                                <option value="Paris">Paris</option>
+                            </select>
+                            <h4>Incluir</h4>
+                            <div class="checkbox-container">
+                                <label for="check1">
+                                    <input type="checkbox" id="check1" value="check1"> Vuelo
+                                </label>
+                                <label for="check2">
+                                    <input type="checkbox" id="check2" value="check2"> Paseos
+                                </label>
+                                <label for="check3">
+                                    <input type="checkbox" id="check3" value="check3"> Hotel
+                                </label>
+                                <label for="check4">
+                                    <input type="checkbox" id="check4" value="check4"> Vehiculo
+                                </label>
+                            </div>
+                        </fieldset>
+                        <fieldset>
+                            <label for="email">Email</label>
+                            <input type="text" name="email" id="email" placeholder="Ingrese su email" required>
+                            <textarea name="detalles" id="detalles" placeholder="Ingrese mas detalles"></textarea>
+                        </fieldset>
+                        <input type="submit" name="enviar" id="enviar" value="Enviar">
+                    </form>
+                </article>
+            </div>
+        </section>
+        <section>
+            <table>
+                <thead>
+                    <tr>
+                        <th>
+                            Destinos
+                        </th>
+                        <th>
+                            Horarios
+                        </th>
+                        <th>
+                            Precios
+                        </th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            Barcelona
+                        </td>
+                        <td>
+                            Lunes 07:00 HS
+                        </td>
+                        <td>
+                            USD 1800
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            Cancun
+                        </td>
+                        <td>
+                            Jueves 10:00 HS
+                        </td>
+                        <td>
+                            USD 1000
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            Rio de Janeiro
+                        </td>
+                        <td>
+                            Viernes 14:00 HS
+                        </td>
+                        <td>
+                            USD 890
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            Paris
+                        </td>
+                        <td>
+                            Domingo 05:00 HS
+                        </td>
+                        <td>
+                            USD 2000
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            <article>
+                <figure>
+                    <img src="./img/images.png" alt="cartel de Salida" title="Cartel">
+                </figure>
+            </article>
+        </section>
+        <footer>
+            <nav>
+                <ul>
+                    <li>
+                        <a href="https://www.instagram.com" target="_blank">
+                            <img src="./img/file.png" alt="Instagram">
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.facebook.com" target="_blank">
+                            <img src="./img/facebook.png" alt="Facebook">
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://x.com" target="_blank">
+                            <img src="./img/x.jpg" alt="X">
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </footer>
+    </main>
+</body>
+
+</html>
